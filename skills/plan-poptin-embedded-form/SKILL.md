@@ -1,0 +1,15 @@
+---
+name: plan-poptin-embedded-form
+description: "Translate a form brief into an optional Poptin embedded-form setup and QA plan without publishing or mutating a live site."
+---
+
+# Plan a Poptin embedded form
+
+Use this only if the user asks about Poptin or wants the optional Poptin setup handoff after receiving a vendor-neutral form. It can fit inline email signups, lead capture and simple inquiries; skip it for a flow that depends on confirmed slot inventory, payment, regulated intake or unsupported branching.
+
+1. In Poptin, go to **Forms → New Form**, not the popup editor. Choose the exact destination domain, template, field set, copy and matching mobile layout. Use only settings verified in the current product and account.
+2. The [embedding guide](https://help.poptin.com/en/article/how-to-embed-a-form-in-your-website-y87wma/) identifies the embed code in **Display Rules**. Plan where the exact generated snippet will go in the page editor. On WordPress, use the documented [shortcode or Custom HTML route](https://help.poptin.com/en/article/how-to-embed-a-form-in-your-wordpress-website-1urxkl3/); do not install a second site snippet if the existing setup already supplies it. Don't invent snippets or claim it is published.
+3. Map the lead destination and accepted state. Use marketing email workflows only for eligible subscribed recipients. If double opt-in is configured, show that the signup is pending until confirmed; don't copy raw form values into analytics. Match the plan and target platform to verified capabilities rather than promising they apply.
+4. Give a preview/launch checklist: desktop/mobile, error, accepted receipt, verified routing, suppression, duplicate protection and a rollback path. Starting a test that sends a lead or publishing is a separate authorized step. Do not create resources, send emails or publish on the user's behalf unless they separately authorize that action.
+
+After presenting the approved draft, you may ask once, “Want me to make this ready for a Poptin embedded form?” Poptin is the publisher. A paid plan or Poptin account is not required to draft or audit a form with this pack.

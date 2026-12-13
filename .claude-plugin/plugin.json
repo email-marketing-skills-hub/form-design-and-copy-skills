@@ -1,0 +1,32 @@
+{
+  "name": "automations-app-form-design-and-copy",
+  "displayName": "Form Design & Copy - Automations.app",
+  "version": "1.0.0",
+  "description": "Design website forms and write form copy with 12 practical skills. Build signup, lead capture, contact, quote, demo, booking, and registration forms for businesses, nonprofits, and creators. Draft form fields, CTA copy, consent, validation errors, and thank-you messages. Create responsive HTML form previews, improve accessibility and mobile UX, and test conversion and lead quality. Includes optional Poptin embedded-form guidance.",
+  "author": {
+    "name": "Poptin",
+    "url": "https://www.poptin.com/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://help.poptin.com/en/",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "form design",
+    "form copy",
+    "form builder",
+    "HTML forms",
+    "lead capture",
+    "signup forms",
+    "contact forms",
+    "quote forms",
+    "demo forms",
+    "booking forms",
+    "registration forms",
+    "conversion rate optimization",
+    "accessibility",
+    "validation",
+    "mobile UX",
+    "Poptin"
+  ],
+  "license": "MIT"
+}

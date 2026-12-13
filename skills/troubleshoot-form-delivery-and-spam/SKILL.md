@@ -1,0 +1,14 @@
+---
+name: troubleshoot-form-delivery-and-spam
+description: "Diagnose missing form leads, duplicate leads, spam, routing errors and broken notifications without guessing where data was lost."
+---
+
+# Troubleshoot form delivery and spam
+
+Trace the exact failure boundary: page renders → visitor submits → provider accepts → destination stores once → intended person or opt-in flow receives notice. Don't assume a thank-you message proves all steps succeeded.
+
+1. Record page, form ID, test time and timezone, expected vs observed behavior and sanitized correlation ID. Use a staging or permissioned sandbox and fictional data. Use an authorized recipient/test destination before sending any test externally.
+2. If no provider record exists, check the exact domain/variant, display condition, consent conflicts, stale embeds, form validation and visible errors. Don't weaken permissions or browser protections to make a live test pass.
+3. If the provider has the lead, check field mapping, integration permissions/status, queue or retries, duplicates, suppression and notification delivery separately. Design one idempotency key per accepted submission; check that retries don't create another lead or another message.
+4. For spam, review disqualification criteria, false-positive examples, server-side validation and appropriate abuse controls. Prefer accessible defenses that preserve legitimate leads and have a fallback. Never infer a spam decision just from an unfamiliar email domain.
+5. Return verified stage, exact blocker, safest next test and owner. Never email prospects, alter a live form or change routing without authorization.
