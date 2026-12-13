@@ -2,7 +2,7 @@
 
 ![Form Design and Copy: an illustrated form with three fields and a submit button](assets/readme-cover.png)
 
-Design website forms and write form copy with 12 practical skills. Build signup, lead capture, contact, quote, demo, booking, and registration forms for businesses, nonprofits, and creators. Draft form fields, CTA copy, consent, validation errors, and thank-you messages. Create responsive HTML form previews, improve accessibility and mobile UX, and test conversion and lead quality. Includes optional Poptin embedded-form guidance.
+Design website forms and write conversion-focused form copy with 12 skills. Use your website URL and optional brand kit to draft lead capture, email signup, contact, quote request, demo, booking, and event registration forms. Write field labels, CTAs, consent copy, validation errors, and thank-you messages. Create responsive HTML form previews, design multi-step flows, improve mobile accessibility, and plan A/B tests for more qualified leads. Includes optional Poptin embedded-form guidance.
 
 Give the assistant the exact website or page URL, explain what the form should accomplish, and share a brand kit, logo, or screenshot if available. It can draft a complete form brief or HTML preview from the information you provide and label anything it could not verify.
 
