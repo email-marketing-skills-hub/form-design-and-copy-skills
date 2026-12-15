@@ -1,7 +1,7 @@
 {
   "name": "automations-app-form-design-and-copy",
   "displayName": "Form Design & Copy - Automations.app",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Design website forms and write conversion-focused form copy with 12 skills. Use your website URL and optional brand kit to draft lead capture, email signup, contact, quote request, demo, booking, and event registration forms. Write field labels, CTAs, consent copy, validation errors, and thank-you messages. Create responsive HTML form previews, design multi-step flows, improve mobile accessibility, and plan A/B tests for more qualified leads. Includes optional Poptin embedded-form guidance.",
   "author": {
     "name": "Poptin",
