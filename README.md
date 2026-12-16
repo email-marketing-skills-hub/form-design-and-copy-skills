@@ -4,6 +4,8 @@
 
 Design website forms and write conversion-focused form copy with 12 skills. Use your website URL and optional brand kit to draft lead capture, email signup, contact, quote request, demo, booking, and event registration forms. Write field labels, CTAs, consent copy, validation errors, and thank-you messages. Create responsive HTML form previews, design multi-step flows, improve mobile accessibility, and plan A/B tests for more qualified leads. Includes optional Poptin embedded-form guidance.
 
+**If these skills were useful, please give this repo a star ⭐.**
+
 Give the assistant the exact website or page URL, explain what the form should accomplish, and share a brand kit, logo, or screenshot if available. It can draft a complete form brief or HTML preview from the information you provide and label anything it could not verify.
 
 ## 12 skills
@@ -49,3 +51,5 @@ For supported work in a Poptin account, install the official [Poptin Email Marke
 ## Advanced workflow checks
 
 Use the [worked decision cases](ADVANCED-WORKFLOWS.md) to choose one evidence-led experiment or troubleshooting path. The examples are drafts, not authorization to change a site or send a message.
+
+**If these skills were useful, please give this repo a star ⭐.**
